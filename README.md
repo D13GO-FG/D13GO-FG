@@ -60,15 +60,6 @@
   </a>
 </div>
 
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=D13GO-FG&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="Diego Flores GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=D13GO-FG&hide_border=true&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
-</div>
-
 <!---
 D13GO-FG/D13GO-FG is a special repository because its README.md appears on your GitHub profile.
 --->
