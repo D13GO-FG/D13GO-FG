@@ -1,0 +1,9 @@
+# Local-only draft guides (never push to public GitHub)
+notes/
+
+# Firebase CLI local cache & logs
+.firebase/
+firebase-debug*.log
+
+# OS & editor files
+.DS_Store
